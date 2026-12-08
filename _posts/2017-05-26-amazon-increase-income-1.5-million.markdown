@@ -2,7 +2,7 @@
 layout: post
 title:  Testing FabexCNC
 date:   2017-05-26 10:05:55 +0300
-image:  /assets/images/Fabex_logo_square.png
+image:  /assets/images/fabex.png
 author: SpectralVectors
 tags:   fabex, cnc, foss, open-source, blender, b3d
 ---
