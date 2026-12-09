@@ -34,6 +34,11 @@ img {
   border: 0;
 }
 
+img:rounded {
+  border-radius: 0rem !important;
+  background-color: #222;
+}
+
 a,
 a:hover,
 a:focus {
